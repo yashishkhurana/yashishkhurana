@@ -12,14 +12,6 @@ Previously cofounder Lucidly Labs (DeFi vaults, $600K seed) · Ex cofounder Aspe
 - Building a mid frequency research stack on perps: own orderbook collector, backtester with fees, slippage and funding, validation layer per strategy.
 - Solved all Wintermute Alpha Challenge 2026 cases ([post](https://x.com/0xYashish/status/2092172553695662566)).
 
-## Featured work
-
-| | |
-|---|---|
-| [**lucidly-portfolio**](https://github.com/yashishkhurana/lucidly-portfolio) | These are DeFi yield strategies I designed and built over two years: a fixed-yield delta-neutral book, a stablecoin loop, a lending allocator and a hedged LP. The production code belongs to Lucidly, so each one here is a rewrite: the allocation and risk rules in plain Python, a replay on bundled data, and a page of results. |
-| [**wintermute-alpha-challenge**](https://github.com/yashishkhurana/wintermute-alpha-challenge-2026) | Worked solutions to every case in the Wintermute Alpha Challenge 2026, one write-up per case: the question, the reasoning, the answer, and what I got wrong first. |
-| [**quant-research**](https://github.com/yashishkhurana/quant-research) | Mid frequency research stack on Binance, Bybit and Hyperliquid perps: L2 book and trade collector, Parquet store, backtester with fees, slippage, funding and forced exits on delisting, point in time universe including delisted contracts, capacity caps with square root impact. Results stated with their numbers: [hedged funding carry on Binance](https://github.com/yashishkhurana/quant-research/blob/main/notes/01_carry.md) doesn't pay after costs and the coins that can hold size don't pay at all; [cross-venue funding](https://github.com/yashishkhurana/quant-research/blob/main/notes/02_mvenue.md) is a real spread with under $200k of capacity; a [regime filter](https://github.com/yashishkhurana/quant-research/blob/main/notes/04_regime.md) finds almost nothing to switch on after January 2025, and a [random forest](https://github.com/yashishkhurana/quant-research/blob/main/notes/05_predict.md) only rediscovers persistence. Parameters for the cross-venue and regime studies were committed before each run. |
-
 ## Background
 
 - **Lucidly Labs**, cofounder, 2023–2026. DeFi earn vaults running onchain market making, delta neutral and leverage looping strategies. Backed by Skycatcher.xyz; finalists: Base Batches 002 and Hadron FC Katana.
